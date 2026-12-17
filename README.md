@@ -57,12 +57,12 @@ Abre http://127.0.0.1:5000 en el entorno local.
 
 | Indicador | Valor |
 |---|---:|
-| [Commits totales](https://github.com/williambjc/BaseDatosII-Cameo-DW/commits/main/) | 7 |
-| [Issues](https://github.com/williambjc/BaseDatosII-Cameo-DW/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/williambjc/BaseDatosII-Cameo-DW/pulls?q=is%3Apr+is%3Amerged) | 0 / 0 |
+| [Commits totales](https://github.com/williambjc/BaseDatosII-Cameo-DW/commits/main/) | 8 |
+| [Issues](https://github.com/williambjc/BaseDatosII-Cameo-DW/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/williambjc/BaseDatosII-Cameo-DW/pulls?q=is%3Apr+is%3Amerged) | 0 / 1 |
 | Cobertura de pruebas | Sin medir |
 | Última actualización | 2026-12-17 |
 
-Rama `main`. Corte previo a la propuesta de documentación.
+Rama `main`. Incluye la integración de esta documentación.
 
 ## Reflexión y Aprendizajes
 
